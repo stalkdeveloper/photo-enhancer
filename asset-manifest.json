@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/photo-enhancer/static/css/main.1dea6051.css",
+    "main.js": "/photo-enhancer/static/js/main.91054912.js",
+    "static/js/453.c1dc9c6c.chunk.js": "/photo-enhancer/static/js/453.c1dc9c6c.chunk.js",
+    "index.html": "/photo-enhancer/index.html",
+    "main.1dea6051.css.map": "/photo-enhancer/static/css/main.1dea6051.css.map",
+    "main.91054912.js.map": "/photo-enhancer/static/js/main.91054912.js.map",
+    "453.c1dc9c6c.chunk.js.map": "/photo-enhancer/static/js/453.c1dc9c6c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1dea6051.css",
+    "static/js/main.91054912.js"
+  ]
+}
